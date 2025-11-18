@@ -2,6 +2,12 @@
 
 Aplikasi Flutter sederhana dengan fitur login, register, dan navigasi menggunakan local storage (Hive).
 
+## Identitas
+Nama        : Eko Susilo  
+NIM         : H1D023077  
+Shift Awal  : D  
+Shift KRS   : B
+
 ## 📱 Fitur
 
 - ✅ Login dan Register
